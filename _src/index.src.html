@@ -1015,10 +1015,11 @@ next.addEventListener('click',function(){go(cur+1)});go(0)})();
 </script>
 <script>
 (function(){var top=document.getElementById('top'),strip=document.querySelector('nav.strip');if(!top||!strip)return;
-var secs=['what','method','record','work','outlook','built','writing'].map(function(i){return document.getElementById(i)}).filter(Boolean);
+var secs=['outlook','what','method','record','work','built','writing'].map(function(i){return document.getElementById(i)}).filter(Boolean);
 var links=[].slice.call(document.querySelectorAll('nav.links a,nav.strip a')),cur=null;
 function upd(){var first=secs[0]?secs[0].getBoundingClientRect().top:9999;top.classList.toggle('nav-on',first<260);
 var c='';secs.forEach(function(x){if(x.offsetParent!==null&&x.getBoundingClientRect().top<=150)c=x.id});
+if(secs.length&&window.innerHeight+window.scrollY>=document.documentElement.scrollHeight-4){var l=secs[secs.length-1];if(l.offsetParent!==null&&l.getBoundingClientRect().top<window.innerHeight)c=l.id}
 if(c!==cur){cur=c;links.forEach(function(a){var on=a.getAttribute('href')==='#'+c;a.classList.toggle('on',on);if(on&&a.parentNode===strip){try{strip.scrollTo({left:a.offsetLeft-strip.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}catch(e){strip.scrollLeft=a.offsetLeft-40}}})}}
 window.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
 var ta=document.getElementById('askin');if(ta&&window.matchMedia&&matchMedia('(max-width:520px)').matches)ta.placeholder='Your organisation';
