@@ -1,4 +1,5 @@
 // jd-tailor: rewrites jacobdutton.co.uk for a visitor's organisation, job spec or brief.
+// NOTE (7 Dec 2026): this copy is out of date. The deployed jd-tailor Worker in Cloudflare (hello@ account) is newer (web search, v3 cache) and is the source of truth: read it from Cloudflare before changing anything.
 // POST /api/tailor {input}          -> streams "KEY: value" lines (text/plain)
 // GET  /api/tailor?for=<slug>       -> same, from cache (generates if missing)
 // GET  /api/health
@@ -63,7 +64,7 @@ TYPE: organisation, job or brief
 NAME: the organisation's short name (for a job or brief, the hiring or client organisation if known, otherwise a 2 to 4 word label)
 LEDE: 1 or 2 sentences, under 40 words, opening the page for them: what I'd do with AI at this organisation (or in this role or project) and why my record fits
 WHAT: 1 sentence, under 25 words, introducing three questions as they apply to them
-VALUE: 2 sentences, under 45 words: productivity, meaning where AI would take real cost out of the work they already do or let them grow without hiring, with 2 specific use cases
+VALUE: 2 sentences, under 45 words: productivity, meaning where AI would save the most time and money in the work they already do, with 2 specific use cases
 VALUE_EV: under 18 words: the single closest proof point from my record
 GROWTH: 2 sentences, under 45 words: where AI could grow what they already sell, with specific ideas
 GROWTH_EV: under 18 words: closest proof point
