@@ -448,7 +448,7 @@ section{padding:clamp(56px,8vw,112px) 0}
 /* detail pass */
 .what-sec{background:var(--stone)}
 #work{background:var(--stone)}
-.outlook{background:var(--paper)}.outlook .more{display:inline-block;margin-top:14px;color:var(--cobalt);font-weight:600;font-size:15px;text-underline-offset:3px}
+.outlook{background:var(--paper)}.outlook .lenses.four{grid-template-columns:repeat(2,1fr)}.outlook .lenses.four .lens:nth-child(3){padding-left:0;border-left:0}.outlook .lenses.four .lens:nth-child(n+3){border-top:1px solid var(--rule);padding-top:22px}.outlook .lenses.four .lens p{margin-bottom:6px}.lens .vm{font-size:14px;color:var(--slate);margin:-6px 0 14px;max-width:40ch}@media (max-width:860px){.outlook .lenses.four{grid-template-columns:1fr}.outlook .lenses.four .lens{padding:20px 0 8px;border-left:0}}.outlook .more{display:inline-block;margin-top:14px;color:var(--cobalt);font-weight:600;font-size:15px;text-underline-offset:3px}
 #built{background:var(--stone);border-top:0}
 #writing{background:var(--paper)}
 .band-wrap{background:var(--paper);padding-bottom:clamp(56px,8vw,112px)}
@@ -535,7 +535,7 @@ section{padding:clamp(56px,8vw,112px) 0}
   <div class="wrap hero-grid">
     <div>
       <h1 id="hero-title" class="display">I get AI working for large companies, groups and investors.</h1>
-      <p class="lede rise d2" data-t="LEDE">I figure out where it pays, prove it works and scale what does.</p>
+      <p class="lede rise d2" data-t="LEDE">I find where it pays, prove it lands in the bank and scale it across everything you own.</p>
       <form class="ask rise d3" id="ask" autocomplete="off">
         <label for="askin">See my first 90 days at your organisation</label>
         <div class="askrow" id="askrow">
@@ -569,24 +569,32 @@ section{padding:clamp(56px,8vw,112px) 0}
 <section class="outlook" id="outlook" aria-labelledby="outlook-title">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="outlook-title" class="display">Where this ends up.</h2>
-      <p>Over the next decade, AI will push the cost of thinking, and then of doing, towards zero.</p>
+      <h2 id="outlook-title" class="display">AI shows up as speed, not value.</h2>
+      <p>Most companies are using AI, but few are worth more because of it. Everyone has a faster assistant, but the work, the decisions and the money still move the way they did. Value only counts when it lands in the bank. Whether you run one company, a group or a portfolio, that takes four shifts.</p>
     </div>
-    <div class="lenses">
+    <div class="lenses four">
       <div class="lens">
-        <h3>Investors</h3>
-        <div class="q">Value moves from labour to capital, and from the company to the portfolio.</div>
-        <a class="more" href="https://jacobdutton.substack.com/p/for-investors-ai-moves-value-from">Read the piece</a>
+        <h3>From private use to shared jobs</h3>
+        <div class="q">Everyone has their own assistant, and the company is no smarter for it.</div>
+        <p>Put AI on the job, not the person: a month-end close, a contract review, a maintenance plan. One brief, one set of data, one owner, and supervision that turns down as the evidence comes in.</p>
       </div>
       <div class="lens">
-        <h3>Companies</h3>
-        <div class="q">When everyone runs the same models, the models stop being an advantage.</div>
+        <h3>From time saved to money in the bank</h3>
+        <div class="q">Time saved is where a case starts, not value.</div>
+        <p>Every use case names which of six returns it brings, and is priced on what it costs to run at full use, not just to build. Doing more beats cutting cost.</p>
+        <a class="more" href="https://jacobdutton.substack.com/p/by-2028-activist-investors-will-be">Read the piece</a>
+      </div>
+      <div class="lens">
+        <h3>From projects to a portfolio that ends in a few big programmes</h3>
+        <div class="q">Most AI is funded as a project, which is why so much stalls after the pilot.</div>
+        <p>Lots of cheap tests to find the few that pay, then real investment behind those few. Use it or buy it by default, and only build to sell where it runs on data nobody else has.</p>
         <a class="more" href="https://jacobdutton.substack.com/p/when-every-company-runs-the-same">Read the piece</a>
       </div>
       <div class="lens">
-        <h3>Customers</h3>
-        <div class="q">Customers will buy through agents, whether they’re consumers or businesses.</div>
-        <a class="more" href="https://jacobdutton.substack.com/p/your-customers-will-buy-through-agents">Read the piece</a>
+        <h3>From one part of the business to everything you own</h3>
+        <div class="q">Prove it once, use it everywhere it applies.</div>
+        <p>Every business unit, brand and market, or every company in a group. For investors, the biggest return is in their own decisions, and where they don’t run the company, they can pay for the first test.</p>
+        <a class="more" href="https://jacobdutton.substack.com/p/for-investors-ai-moves-value-from">Read the piece</a>
       </div>
     </div>
   </div>
@@ -596,25 +604,28 @@ section{padding:clamp(56px,8vw,112px) 0}
   <div class="wrap">
     <div class="sec-head">
       <h2 id="what-title" class="display">Where I put AI to work.</h2>
-      <p data-t="WHAT">I’ve spent eighteen years working out what large companies should invest in and what they shouldn’t. Most companies are using AI, but few are worth more because of it: it makes people faster, but the work around them hasn’t changed. I look at AI value creation through three lenses, and start every piece of work with the same three questions.</p>
+      <p data-t="WHAT">I’ve spent eighteen years working out what large companies should invest in and what they shouldn’t. I look at AI value creation through three lenses, with one method for all three. Only what counts as value, and what proves it, changes.</p>
     </div>
     <div class="lenses">
       <div class="lens">
         <h3>Productivity</h3>
         <div class="q">Where can AI take real cost out?</div>
         <p data-t="VALUE">I find where AI takes cost out of the work a company already does, or lets it grow without hiring, test it on its own data and real cases and stop what doesn’t work early. I did it across ADQ’s 20+ companies.</p>
+        <div class="vm">Value means cost out, hires avoided or losses avoided, proved in a budget line.</div>
         <div class="ev" data-t="VALUE_EV"><b>$40M+</b> of annualised savings from the 16 AI initiatives in use at ADQ</div>
       </div>
       <div class="lens">
         <h3>Growth</h3>
         <div class="q">Where can AI grow what you already sell?</div>
         <p data-t="GROWTH">I find where AI lifts revenue in the products, services and channels a company already has, from machine learning on product data to personalisation at scale. I’ve done it for Hilton, JCB and Walgreens.</p>
+        <div class="vm">Value means margin or revenue from what you already sell, proved in that revenue line.</div>
         <div class="ev" data-t="GROWTH_EV"><b>JCB</b>: AI predictive maintenance built into its heavy equipment</div>
       </div>
       <div class="lens">
         <h3>Innovation</h3>
         <div class="q">What new AI businesses should you build?</div>
-        <p data-t="INNOVATION">I build new AI ventures, products and services, from the first customer test to a business that makes money: at IPG, through Future Foundry for Mars, Microsoft and Salesforce, and in my own studio.</p>
+        <p data-t="INNOVATION">I build new AI ventures, products and services, from the first customer test to a business that stands on its own: at IPG, through Future Foundry for Mars, Microsoft and Salesforce, and in my own studio.</p>
+        <div class="vm">Value means new revenue, proved by customers paying first, then a business that stands on its own.</div>
         <div class="ev" data-t="INNOVATION_EV"><b class="num">10</b> businesses launched at IPG, one to $20M ARR in 18 months</div>
       </div>
     </div>
@@ -623,67 +634,67 @@ section{padding:clamp(56px,8vw,112px) 0}
       <ol data-t="FIRST90"></ol>
     </div>
     <p class="remit stack">I’ve put most kinds of AI to work: predictive models, computer vision and physical AI, generative AI, and agents connected to a company’s own systems and data. Each one is tested with evals before and after launch, with guardrails and a person signing off where it matters.</p>
-    <p class="remit">I decide which AI use cases get funded, prove they work before they scale and get them into day-to-day work.</p>
+    <p class="remit">I decide which AI use cases get funded, prove they pay before they scale and get them into day-to-day work.</p>
   </div>
 </section>
 
 <section class="method" id="method" aria-labelledby="method-title">
   <div class="wrap">
     <div class="sec-head">
-      <h2 id="method-title" class="display">AI should be funded like a portfolio, not a project.</h2>
-      <div class="paras"><p>Most companies fund AI as a project: pick a use case, build it, roll it out and hope people use it. That’s why so much stalls after the pilot.</p><p>I run it as a portfolio instead: five stages with three steps in each, and the money only grows as the evidence does. I call it the Traction Method, because what counts is AI in use and paying back.</p></div>
+      <h2 id="method-title" class="display">Fund AI like a portfolio, then a programme.</h2>
+      <div class="paras"><p>Most companies fund AI as a project: pick a use case, build it, roll it out and hope people use it. That’s why so much stalls after the pilot.</p><p>I run it as a portfolio instead: five stages with three steps in each, and investment grows only as the evidence does. Lots of cheap tests find the few that pay, then real investment goes behind those few. I call it the Traction Method, because what counts is AI in use and paying back.</p></div>
     </div>
     <div class="tm" id="tm">
       <div class="tm-track" role="tablist" aria-label="The five stages of the Traction Method">
-        <button type="button" role="tab" id="tm-t1" aria-controls="tm-p1" aria-selected="true"><span class="n">Stage 1</span><span class="name">Mine</span><span class="tag">No money yet</span><i class="amt" style="--h:4px"></i></button>
-        <button type="button" role="tab" id="tm-t2" aria-controls="tm-p2" aria-selected="false"><span class="n">Stage 2</span><span class="name">Size</span><span class="tag">No money yet</span><i class="amt" style="--h:4px"></i></button>
-        <button type="button" role="tab" id="tm-t3" aria-controls="tm-p3" aria-selected="false"><span class="n">Stage 3</span><span class="name">Test</span><span class="tag">A little money</span><i class="amt" style="--h:16px"></i></button>
-        <button type="button" role="tab" id="tm-t4" aria-controls="tm-p4" aria-selected="false"><span class="n">Stage 4</span><span class="name">Prove</span><span class="tag">More money</span><i class="amt" style="--h:36px"></i></button>
-        <button type="button" role="tab" id="tm-t5" aria-controls="tm-p5" aria-selected="false"><span class="n">Stage 5</span><span class="name">Scale</span><span class="tag">The most money</span><i class="amt" style="--h:64px"></i></button>
+        <button type="button" role="tab" id="tm-t1" aria-controls="tm-p1" aria-selected="true"><span class="n">Stage 1</span><span class="name">Mine</span><span class="tag">No investment yet</span><i class="amt" style="--h:4px"></i></button>
+        <button type="button" role="tab" id="tm-t2" aria-controls="tm-p2" aria-selected="false"><span class="n">Stage 2</span><span class="name">Size</span><span class="tag">No investment yet</span><i class="amt" style="--h:4px"></i></button>
+        <button type="button" role="tab" id="tm-t3" aria-controls="tm-p3" aria-selected="false"><span class="n">Stage 3</span><span class="name">Test</span><span class="tag">A little investment</span><i class="amt" style="--h:16px"></i></button>
+        <button type="button" role="tab" id="tm-t4" aria-controls="tm-p4" aria-selected="false"><span class="n">Stage 4</span><span class="name">Prove</span><span class="tag">More investment</span><i class="amt" style="--h:36px"></i></button>
+        <button type="button" role="tab" id="tm-t5" aria-controls="tm-p5" aria-selected="false"><span class="n">Stage 5</span><span class="name">Scale</span><span class="tag">The most investment</span><i class="amt" style="--h:64px"></i></button>
       </div>
       <div class="tm-panel" role="tabpanel" id="tm-p1" aria-labelledby="tm-t1">
         <div class="tm-main"><h3>Where could AI pay?</h3><p>I start with the money, then the people closest to the work, not the technology. 276 AI use cases were found this way across ADQ’s operating companies.</p></div>
         <div class="tm-side"><ul class="tm-list">
-          <li><b>Money</b><span>The gap the CEO and CFO need the business to close.</span></li>
-          <li><b>Ask</b><span>Sessions with the people closest to the work and the customer, watching the work as well.</span></li>
-          <li><b>List</b><span>Every opportunity written up the same way, with an owner.</span></li>
+          <li><b>Money</b><span>The gap the CEO and CFO need closed, starting with work already paid for outside.</span></li>
+          <li><b>Ask</b><span>Sessions with the people closest to the work and the customer, watching the work too.</span></li>
+          <li><b>List</b><span>Every use case written up the same way, with an owner.</span></li>
         </ul></div>
       </div>
       <div class="tm-panel" role="tabpanel" id="tm-p2" aria-labelledby="tm-t2">
-        <div class="tm-main"><h3>What’s it worth, and is it ready?</h3><p>First I name how it pays: cost that leaves the P&amp;L, hires it won’t need, margin recovered, profit added or cash freed up. Time saved on its own doesn’t count. Then it has to pass three checks before it gets any money. They put a value on it and name the assumption most likely to be wrong.</p></div>
+        <div class="tm-main"><h3>What’s it worth, and is it ready?</h3><p>First I name which of six returns it brings: cost out, hires avoided, margin recovered, profit added, cash freed up or losses avoided. Time saved on its own doesn’t count. Then it has to pass three checks before any investment. They put a value on it and name the assumption most likely to be wrong.</p></div>
         <div class="tm-side"><ul class="tm-list">
-          <li><b>Worth</b><span>Which way it pays, what it’s worth if it works, times the odds, less the running cost.</span></li>
-          <li><b>Ready</b><span>Whether the data, customers and route to market are there.</span></li>
+          <li><b>Worth</b><span>What it’s worth a year after reach and the odds it works, less the cost to run at full use.</span></li>
+          <li><b>Ready</b><span>Whether the AI can reach the documents, data and rules a good employee would use. For growth, the customers and route to market too.</span></li>
           <li><b>Standard</b><span>Whether AI can beat the best of what’s there today.</span></li>
         </ul></div>
       </div>
       <div class="tm-panel" role="tabpanel" id="tm-p3" aria-labelledby="tm-t3">
-        <div class="tm-main"><h3>Does it work on real cases?</h3><p>A little money pays for the cheapest test of that assumption, on the company’s own data and real cases. Three things are agreed before it starts.</p></div>
+        <div class="tm-main"><h3>Does it work on real cases?</h3><p>A little investment pays for the cheapest test of that assumption, on the company’s own data and real cases. Three things are agreed before it starts.</p></div>
         <div class="tm-side"><ul class="tm-list">
           <li><b>Owner</b><span>A named person in the business who answers for the result.</span></li>
-          <li><b>Baseline</b><span>What it costs or earns today, before anything changes.</span></li>
-          <li><b>Target</b><span>The result it has to hit on the company’s own cases.</span></li>
+          <li><b>Baseline</b><span>What it costs or earns today, and the time to payback.</span></li>
+          <li><b>Target</b><span>The result it has to hit on real cases, and the failure line.</span></li>
         </ul></div>
       </div>
       <div class="tm-panel" role="tabpanel" id="tm-p4" aria-labelledby="tm-t4">
-        <div class="tm-main"><h3>Does it pay in live use?</h3><p>If it passes the test, more money pays for a run in live use, measured against the baseline.</p></div>
+        <div class="tm-main"><h3>Does it pay in live use?</h3><p>If it passes the test, more investment pays for a run in live use, measured against the baseline.</p></div>
         <div class="tm-side"><ul class="tm-list">
-          <li><b>Supervised</b><span>A person checks the AI’s work until it hits the target.</span></li>
-          <li><b>Cleared</b><span>Signed off by the CIO, CTO and CISO before it goes live.</span></li>
-          <li><b>Measured</b><span>On what lands in the bank, against the baseline.</span></li>
+          <li><b>Supervised</b><span>A person reads the outputs. Supervision turns down only as the evidence comes in.</span></li>
+          <li><b>Cleared</b><span>CIO, CTO and CISO sign off, including how private data, outside content and sending things out are controlled.</span></li>
+          <li><b>Measured</b><span>On what lands in the bank, after running costs.</span></li>
         </ul></div>
       </div>
       <div class="tm-panel" role="tabpanel" id="tm-p5" aria-labelledby="tm-t5">
-        <div class="tm-main"><h3>Where else does it apply?</h3><p>Only what’s proved gets the big money. At ADQ, 16 of 276 made it this far. All 16 are in use, with $40M+ of annualised savings.</p></div>
+        <div class="tm-main"><h3>Where else does it apply?</h3><p>Only what’s proved gets the most investment. At ADQ, 16 of 276 made it this far. All 16 are in use, with $40M+ of annualised savings.</p></div>
         <div class="tm-side"><ul class="tm-list">
-          <li><b>Roll out</b><span>To everyone who does that work or buys that product.</span></li>
-          <li><b>Share</b><span>The rest of the group can use it, buy it or sell it.</span></li>
-          <li><b>Report</b><span>One report across the portfolio, on the same measures.</span></li>
+          <li><b>Roll out</b><span>To everyone who does that work or buys that product, with training, a changed role and a manager who owns the number.</span></li>
+          <li><b>Share</b><span>The rest of the group uses it or buys it. A new product sells outside only where it runs on data nobody else has.</span></li>
+          <li><b>Report</b><span>One page across the portfolio, on the same measures.</span></li>
         </ul></div>
       </div>
       <div class="tm-nav"><button type="button" class="next">Next: Size</button></div>
     </div>
-    <div class="gates-foot"><span class="measure">Every use case is measured the same way: a baseline before it starts, the impact after, and one report across the portfolio. The evidence moves from Signals, to Proof, to Commitment, and the money moves with it.</span></div>
+    <div class="gates-foot"><span class="measure">Every use case is measured the same way: a baseline before it starts, the result after running costs, and one report across the portfolio. The evidence moves from Signals (what people say and early data), to Proof (it hits the target on real cases), to Commitment (it shows in a budget or revenue line), and the investment moves with it.</span></div>
     <div class="tm-cta"><div><b>Run it on one of your own use cases.</b><span>The five Traction Method worksheets, one for each stage, with the sizing formula. Free to download and print.</span></div><div class="tm-cta-act"><a class="btn" href="/resources/traction-method-worksheets.pdf">Get the worksheets</a><a class="more" href="https://jacobdutton.substack.com/p/most-ai-use-cases-shouldnt-get-funded">Read the full guide</a></div></div>
     <figure class="shot"><div class="ph"><img src="__IMG_stage-copenhagen-frontier__" alt="Jacob Dutton on stage at the Innovation Roundtable Summit in Copenhagen, presenting where AI is changing corporate innovation" loading="lazy" width="1800" height="1200"></div></figure>
   </div>
