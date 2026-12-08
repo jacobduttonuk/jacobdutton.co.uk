@@ -6,7 +6,8 @@ meta='''<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="canonical" href="https://www.jacobdutton.co.uk/">
 <meta property="og:type" content="profile">
-<meta property="og:description" content="Most companies are using AI, but few are worth more because of it. I find where it pays, prove it in the accounts and scale it across everything a company, group or investor owns.">
+<meta property="og:description" content="I get AI working for large companies, groups and investors. I find where AI will pay, prove it in the P&amp;L, then scale it.">
+<meta name="twitter:description" content="I get AI working for large companies, groups and investors. I find where AI will pay, prove it in the P&amp;L, then scale it.">
 <meta property="og:url" content="https://www.jacobdutton.co.uk/">
 <meta property="og:image" content="https://www.jacobdutton.co.uk/jacob-dutton.jpg">
 <meta name="twitter:card" content="summary">
