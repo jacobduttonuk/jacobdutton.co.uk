@@ -59,6 +59,7 @@ AI-led ventures and products, each built with a large company on board from day 
 - Jingzi (growth): An AI personalisation engine for Avon in China, combining connected devices, biometric data and machine learning, sold as a WeChat skincare subscription. With Avon.
 - CarbonOS (innovation): Automates carbon accounting across a supply chain by plugging into procurement and logistics data, with reports that stand up to audit. With BP.
 - RegIntel (innovation): Reads regulatory changes, checks them against a firm's own policies and drafts the compliance reporting. With Grant Thornton.
+- Talent Match (productivity): reads a client's brief, searches the firm's own database of past candidates, checks who has since moved roles and puts forward a ranked shortlist with the reasons. With a global recruitment firm.
 - Twin (innovation): Digital twins of factory operations that predict failures before they happen and cut unplanned downtime. With Boeing.
 - RouteLogic (innovation): Routes urban deliveries across vans, EVs and cargo bikes in real time, using live traffic, weather and demand. With GXO.
 - Healthbox (growth): AI-personalised supplements, formulated to each customer's own needs; 20,000+ subscribers, with renewals 35% above the category. With Holland & Barrett.
