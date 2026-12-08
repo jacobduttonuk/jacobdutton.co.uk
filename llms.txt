@@ -50,11 +50,11 @@ Worksheets: the five Traction Method worksheets (use case card, sizing sheet, te
 
 ## What he's built
 
-Products and ventures, each built with a large company on board from day one:
+Across productivity, growth and innovation, each built with a large company on board from day one:
 - Partner Scout (productivity): agents scout, screen and keep watching robotics and physical AI partners against each operating company's needs, then book the first meetings; about 300 partners tracked, leading to 23 proofs of concept with 16 of them. At ADQ.
 - Case Builder (productivity): takes a use case, maps its value chain, researches the assumptions behind it and drafts the business case numbers for the team to edit. At ADQ.
 
-- CareFlow (innovation): Predicts when a hospital patient is deteriorating, from vital signs, lab results and clinical notes, so care teams can step in earlier. With Kaiser Permanente.
+- CareFlow (innovation): Predicts when a hospital patient is deteriorating, from vital signs, lab results and clinical notes, so care teams can step in earlier. With Kaiser Permanente. https://curzonstreet.ventures/ventures/careflow
 - LiveLink+ (growth): Built on top of JCB LiveLink. AI on machine data that predicts when heavy equipment needs maintenance, before it breaks down on site. With JCB. https://www.jcb.com/en-gb/livelink
 - Hive (innovation): the first Hive connected thermostat, which turned British Gas into a smart home business, a $14M subscription business in its first year. https://www.hivehome.com
 - Jingzi (growth): An AI personalisation engine for Avon in China, combining connected devices, biometric data and machine learning, sold as a WeChat skincare subscription. With Avon.
@@ -63,7 +63,7 @@ Products and ventures, each built with a large company on board from day one:
 - Talent Match (productivity): reads a client's brief, searches the firm's own database of past candidates, checks who has since moved roles and puts forward a ranked shortlist with the reasons. With a global recruitment firm.
 - Twin (innovation): Digital twins of factory operations that predict failures before they happen and cut unplanned downtime. With Boeing. https://curzonstreet.ventures/ventures/twin
 - Digital Key (growth): keyless room entry through the Hilton Honors app, part of four years running Hilton's guest experience and digital product strategy. With Hilton.
-- RouteLogic (innovation): Routes urban deliveries across vans, EVs and cargo bikes in real time, using live traffic, weather and demand. With GXO.
+- RouteLogic (innovation): Routes urban deliveries across vans, EVs and cargo bikes in real time, using live traffic, weather and demand. With GXO. https://curzonstreet.ventures/ventures/route-logic
 - Healthbox (growth): AI-personalised supplements, formulated to each customer's own needs; 20,000+ subscribers, with renewals 35% above the category. With Holland & Barrett.
 
 ## Selected work
