@@ -50,7 +50,7 @@ Worksheets: the five Traction Method worksheets (use case card, sizing sheet, te
 
 ## What he's built
 
-Across productivity, growth and innovation, each built with a large company on board from day one:
+Across productivity, growth and innovation:
 - Partner Scout (productivity): agents scout, screen and keep watching robotics and physical AI partners against each operating company's needs, then book the first meetings; about 300 partners tracked, leading to 23 proofs of concept with 16 of them. At ADQ.
 - Case Builder (productivity): takes a use case, maps its value chain, researches the assumptions behind it and drafts the business case numbers for the team to edit. At ADQ.
 
