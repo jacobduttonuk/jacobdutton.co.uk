@@ -25,7 +25,7 @@ Most companies are using AI. Few are getting a return on it. Most of the spend h
 
 A method Jacob developed for deciding which AI to test, fund and scale. Five stages, three steps in each, with investment growing as the evidence does. Each stage costs more than the last, so most of the money goes to the few use cases that pay. It works the same way for productivity, growth and innovation.
 
-1. Mine (no investment yet): where could AI pay? He starts with the goal, then the people closest to the work. The technology comes later. 276 AI use cases were found this way across ADQ's operating companies.
+1. Mine (no investment yet): where could AI pay? He starts with the goal, then the people closest to the work. The technology comes later.
    - Goal: the number leadership needs to move, then whether that's a productivity, growth or innovation goal.
    - Ask: sessions with the people closest to the work, the product or the customer, depending on the goal.
    - List: every use case written up the same way, with an owner.
@@ -41,7 +41,7 @@ A method Jacob developed for deciding which AI to test, fund and scale. Five sta
    - Run: a live run, with a person checking the work until it's proved it can be trusted.
    - Approve: sign-off from whoever owns the risk: the CIO, CTO and CISO for systems and data, the commercial leads for customers.
    - Measure: the result in the P&L, after running costs.
-5. Scale (the most investment): where else does it apply? Only what's proved gets the most investment. At ADQ, 16 of 276 made it this far. All 16 are in use, with $40M+ of annualised savings after running costs.
+5. Scale (the most investment): where else does it apply? Only what's proved in live use gets the most investment.
    - Embed: into day-to-day work, with training, changed roles and a manager who owns the number.
    - Share: across the rest of the business, group or portfolio.
    - Report: one page across every use case, on the same measures.
